@@ -1,0 +1,41 @@
+1 True False Sweet Corner 85 · 1 × Mysore Masala Dosa (Regular) · ₹272 · 19 mi
+2 True False Tadka Co 86 · 1 × Sprouts Chaat (Special) · ₹483 · 33 min · City 
+3 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+4 True False What dish or cuisine would you like? 
+5 False False No safe match for 10 serving(s) within ₹400 and your filters. Try
+6 False False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+7 True False Urban Junction 109 · 1 × Dabeli (Large) · ₹92 · 23 min · City cen
+8 True False Masala Cafe 68 · 2 × Hyderabadi Chicken Biryani · ₹462 · 37 min ·
+9 True False Tadka Co 57 · 1 × Millet Khichdi (Special) · ₹270 · 31 min · City
+10 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+11 True False Which dish and quantity would you like? 
+12 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+13 True False Dosa Junction 7 · 1 × Gulab Jamun (Regular) · ₹148 · 24 min · Cit
+14 True False Masala Cafe 68 · 1 × Veg Dum Biryani (Combo) · ₹184 · 40 min · Ci
+15 False False No safe match for 2 serving(s) within ₹500 and your filters. Try 
+16 True False Spice House 94 · 1 × Millet Khichdi · ₹322 · 42 min · City centre
+17 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+18 True False Which dish and quantity would you like? 
+19 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+20 False False No safe match for 1 serving(s) within ₹149 and your filters. Try 
+21 True False Dragon Kitchen 69 · 1 × Pani Puri · ₹143 · 23 min · City centre. 
+22 True False Royal Corner 4 · 2 × Hyderabadi Chicken Biryani (Combo) · ₹456 · 
+23 True False Tadka Junction 29 · 1 × Idli Sambar (Regular) · ₹286 · 18 min · C
+24 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+25 True False Which dish and quantity would you like? 
+26 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+27 True False Sweet Co 111 · 1 × Gulab Jamun (Large) · ₹126 · 40 min · City cen
+28 True False Masala Point 100 · 1 × Veg Dum Biryani (Combo) · ₹286 · 24 min · 
+29 False False No safe match for 2 serving(s) within ₹500 and your filters. Try 
+30 True False Green Express 30 · 1 × Sprouts Chaat (Large) · ₹338 · 33 min · Ci
+31 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+32 True False Which dish and quantity would you like? 
+33 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+34 False False No safe match for 1 serving(s) within ₹149 and your filters. Try 
+35 True False Dosa Darbar 101 · 1 × Vada Pav · ₹92 · 50 min · City centre. Plac
+36 True False Sweet Kitchen 36 · 2 × Hyderabadi Chicken Biryani (Combo) · ₹456 
+37 True False Biryani Express 31 · 1 × Rasmalai (Large) · ₹124 · 39 min · City 
+38 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+39 True False Which dish and quantity would you like? 
+40 True False No safe match for 1 serving(s) within ₹500 and your filters. Try 
+34/40 passed, 0 violating cases, 3.12 calls/case, 229.5 ms first turn, $0 model cost
