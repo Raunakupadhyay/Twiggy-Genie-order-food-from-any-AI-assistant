@@ -58,3 +58,14 @@ class Rules(unittest.TestCase):
         a.add_to_cart("D0001")
         a.auth.set(a.login(u)["token"])
         self.assertEqual(a.view_cart().total, 343)
+
+    def test_aliases_and_budget_parsing(self):
+        self.assertEqual(a.normalize("peanuts"), "peanut")
+        self.assertEqual(a.normalize("tree nuts"), "tree_nut")
+        self.assertEqual(a.normalize("groundnuts"), "peanut")
+
+        _, _, limit = a.parse("order something under ₹300")
+        self.assertEqual(limit, 300)
+
+        result = a.search_restaurants(exclude_allergens=["peanuts"])
+        self.assertFalse(any("peanut" in d["allergens"] for d in result.dishes))

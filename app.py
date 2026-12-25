@@ -50,7 +50,9 @@ def normalize(a):
     return {
         "milk": "dairy",
         "groundnut": "peanut",
+        "ground_nut": "peanut",
         "treenut": "tree_nut",
+        "tree_nut": "tree_nut",
         "soya": "soy",
         "wheat": "gluten",
         "prawn": "shellfish",
@@ -305,6 +307,10 @@ def search_restaurants(
     """Open restaurants and matching dishes in your city. Rating filters restaurants, ETA in minutes, price per dish in INR. Profile always enforced."""
     with state() as s:
         p = s["profile"]
+        excluded = set()
+        for allergen in exclude_allergens or []:
+            normalized = normalize(allergen)
+            excluded.update(["peanut", "tree_nut"] if normalized == "nut" else [normalized])
         rows = []
         for d in D.values():
             r = R[d["restaurant_id"]]
@@ -327,7 +333,7 @@ def search_restaurants(
             ):
                 continue
             if not min_spice <= d["spice_level"] <= max_spice or set(
-                exclude_allergens or []
+                excluded
             ).intersection(d["allergens"]):
                 continue
             minutes = eta(d, p)
@@ -646,7 +652,7 @@ def parse(t):
     return (
         filters,
         qty,
-        int(price[2]) - int(price[1] in ["under", "below"]) if price else None,
+        int(price[2]) if price else None,
     )
 
 
